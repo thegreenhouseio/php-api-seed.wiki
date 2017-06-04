@@ -42,6 +42,14 @@ $ git push origin <branch>
 To keep up to date, just fetch again from upstream, and `merge` or `cherry-pick` in the desired changes.
 
 ### Repo Configuration
+1. README.md
+- project name and overview
+1. Vagrantfile
+- hostname
+1. bin/
+- configure `$DEPLOY_DIR` if needed
+
+
 README, project name, etc
 
 ### Configuration
