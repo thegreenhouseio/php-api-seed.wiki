@@ -32,7 +32,7 @@ $ git fetch upstream
 # switch to your desired "target" branch, e.g. master, develop, etc
 # and pull the latest in
 $ git checkout <branch>
-$ git merge upstream/master
+$ git merge upstream/master --allow-unrelated-histories
 
 # commit your changes
 $ git commit -a -m "init commit, in sync with upstream"
