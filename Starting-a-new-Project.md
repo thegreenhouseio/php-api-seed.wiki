@@ -39,8 +39,8 @@ To keep up to date, just fetch again from upstream, and `merge` or `cherry-pick`
   * configure `$DEPLOY_DIR` if needed
 
 ### Project Configuration
-- deploy script
-
+1. `vagrant.sh`
+1. deploy script
 - controller.php
 - deploy script
 - oath token?
