@@ -1,20 +1,3 @@
-## Setup Steps
-//TODO configuring the repo
-configure
-- deploy script
-- build.xml (project name, project description, documentation task)
-- controller.php
-- Vagrantfile hostname
-- deploy script
-- hardcoded dev path in test files
-- oath token?
-- local config (contact)?
-- config file location?
-- config values
-- routes
-- CI setup
-- email
-
 ## Overview
 This guide documents how to get started with this seed to stand up an API backend.
 
@@ -42,18 +25,32 @@ $ git push origin <branch>
 To keep up to date, just fetch again from upstream, and `merge` or `cherry-pick` in the desired changes.
 
 ### Repo Configuration
-1. README.md
-- project name and overview
-1. Vagrantfile
-- hostname
-1. bin/
-- configure `$DEPLOY_DIR` if needed
+1. `README.md`
+  * project name and overview
+1. `build.xml`
+  * project name
+  * project version (to `0.1.0-SNAPSHOT`)
+  * property version - project name
+1. `Vagrantfile`
+  * hostname
+1. `composer.json`
+  * autoload namespace
+1. `bin/`
+  * configure `$DEPLOY_DIR` if needed
 
+### Project Configuration
+- deploy script
 
-README, project name, etc
-
-### Configuration
-ini files
+- controller.php
+- deploy script
+- oath token?
+- ini files
+- local config (contact)?
+- config file location?
+- config values
+- routes
+- CI setup
+- email
 
 ## Production
 All the steps
@@ -67,13 +64,10 @@ All the steps
 ### MySQL
 
 
-
-
-
-### Environment Configuration
+### Environment Setup
 The application expects the following files to be deployed to the webroot
 * config.ini
-* as-api.phar
+* tgh-api.phar
 * controller.php
 
 In some form or another, the environment should have some sort of rewriting / proxying of requests for the API to pass 
@@ -105,7 +99,7 @@ webroot, configured accordingly, and renamed to `config.ini`.  (This is done aut
 
 *It is highly recommended that the config-{env}.ini file be located outside the webroot*
 
-### Env Config (ini)
+### Environment Configuration (ini)
 `config-env.ini` path should be configured in `config-bootrap.ini` (see above).  When deployed, the file should be
 renamed to `config-env.ini`  (This is done automatically when developing locally)
 
